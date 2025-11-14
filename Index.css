@@ -1,0 +1,186 @@
+/* Algemene stijl */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+/* Navigatie met vuur-kleurovergang */
+nav {
+  background: linear-gradient(90deg, #000dff, #000000, #ff0000, #ffee00, #098000);
+  padding: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  padding: 10px 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo {
+  height: 80px;
+}
+
+
+/* Content blokken */
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.content-image {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.content-text {
+  max-width: 600px;
+}
+
+.content-text h1,
+.content-text h2 {
+  margin-bottom: 1rem;
+  color: #ff7f00;
+}
+
+/* Hero sectie */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px #000;
+  color: #ff7f00;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 500px;
+}
+
+/* Algemene sectie stijl */
+section {
+  padding: 4rem 2rem;
+}
+
+section h2{
+ font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ff7f00;
+}
+
+section h3 {
+   font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ff7000;
+}
+
+section h4 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ff7f00;
+  text-align: center;
+
+}
+
+ section p{
+  text-align: center;
+ }
+
+ section{
+  text-align: center;
+ }
+
+/* Grid voor foto's of hobby's */
+.section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.section img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Mail link stijl */
+.mail-link {
+  color: #ff7f00;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid #ff7f00;
+  transition: all 0.3s ease;
+}
+
+.mail-link:hover {
+  color: #fff;
+  background-color: #ff7f00;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #000dff, #000000, #ff0000, #ffee00, #098000);
+  text-align: center;
+  padding: 1rem;
+  color: #fff;
+  font-size: 1 rem;
+  position: relative;
+  bottom: 10%;
+  width: 100%;
+}
+
